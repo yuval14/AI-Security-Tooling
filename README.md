@@ -68,6 +68,15 @@ The workbook incorporates practical mappings to major AI security and risk-manag
 
 A security-requirements workbook for organizations using AI coding agents and agentic software-development workflows. It translates concepts from **The New SDLC With Vibe Coding** into practical requirements for governance, identity, permissions, repository access, execution isolation, secret protection, supply-chain security, testing, logging, traceability, human approval, incident response, and recovery.
 
+### IRM / DRM Information Security Requirements Workbook
+
+- [Workbook page](./IRM_DRM_Information_Security_Requirements_Workbook/)
+- [Download Excel workbook](./IRM_DRM_Information_Security_Requirements_Workbook/IRM_DRM_Information_Security_Requirements_Workbook%20v1.0.xlsx)
+
+A structured information-security requirements workbook for evaluating Information Rights Management (IRM) and Digital Rights Management (DRM) capabilities across cloud, hybrid, and on-premises environments.
+
+The workbook supports assessment of encryption, persistent data protection, rights and usage enforcement, external information control, identity and access management, monitoring, privacy, governance, interoperability, resilience, and implementation requirements across Microsoft Azure, Google Cloud, and on-premises or third-party solutions.
+
 ### AI Use by Office Employees: Threats and Defensive Responses
 
 - [Workbook page](./AI-Use-by-Office-Employees-Threats-and-Defensive-Responses/)

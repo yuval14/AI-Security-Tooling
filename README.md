@@ -104,3 +104,13 @@ These workbooks are professional planning, assessment, monitoring, detection, th
 Use of these tools is permitted only for lawful, ethical, authorized, defensive, and protective purposes. The tools must not be used to cause, enable, facilitate, or materially increase the risk of harm.
 
 The [Responsible and Protective Use License](./LICENSE) is the controlling license. The repository also includes a [Creative Commons-Inspired Sharing Notice](./CREATIVE-COMMONS-NOTICE.md) covering attribution and responsible sharing practices without replacing or weakening the protective-use restrictions.
+
+## Related research repositories
+
+- [Artificial Intelligence Cyber Shield](https://github.com/yuval14/Artificial-Intelligence-Cyber-Shield)
+- [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution)
+- [Cybersecurity Detection Engineering](https://github.com/yuval14/Cybersecurity-Detection-Engineering)
+- [Managing the Cyber Frontline](https://github.com/yuval14/Managing-the-Cyber-Frontline)
+- [Military Strategy Books](https://github.com/yuval14/Military-Strategy-Books)
+
+[Research portfolio - Yuval Sinay](https://github.com/yuval14)

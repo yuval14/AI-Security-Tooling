@@ -1,5 +1,7 @@
 # AI Security Tooling
 
+[Open interactive explorer](https://yuval14.github.io/AI-Security-Tooling/) · [Research portfolio](https://yuval14.github.io/)
+
 **Author:** Yuval Sinay  
 **Year:** 2026
 

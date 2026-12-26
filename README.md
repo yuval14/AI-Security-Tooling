@@ -89,6 +89,13 @@ Bilingual employee-awareness workbooks covering forty practical AI-related offic
 
 The material addresses data exposure, shadow AI, prompt injection, unsafe integrations, agent permissions, fraud, deepfakes, hallucinations, privacy, intellectual property, third-party services, malicious code, and other everyday AI-use risks.
 
+### Virtual Patching Security Requirements Workbook
+
+- [Workbook page](./Virtual_Patching_Security_Requirements_Workbook/)
+- [Download Excel workbook](./Virtual_Patching_Security_Requirements_Workbook/Virtual_Patching_Security_Requirements_Workbook_v1.0.xlsx)
+
+A vendor-neutral evaluation and procurement framework for virtual patching, exploit mitigation, vulnerability operations, attack-path coverage, risk-based patch prioritization, formal assurance, independent verification, and safe release governance. Includes 224 requirements, 130 verification cases, 20 proof obligations, 120 references, and a reproducible finite-model demonstration.
+
 ## How to Use the Tools
 
 1. Open the relevant workbook page to review its scope, intended users, and usage guidance.

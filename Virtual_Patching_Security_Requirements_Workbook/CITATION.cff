@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this requirements workbook, please cite it as follows."
+title: "Virtual Patching Security Requirements Workbook"
+type: software
+authors:
+  - family-names: Sinay
+    given-names: Yuval
+
+version: "1.0"
+date-released: "2026-12-26"
+abstract: "Vendor-neutral security requirements, risk prioritization, attack-path and formal assurance evaluation framework for virtual patching, with independent verification cases and a reproducible finite abstract proof example."
+keywords:
+  - virtual patching
+  - vulnerability management
+  - risk prioritization
+  - formal verification
+  - attack paths

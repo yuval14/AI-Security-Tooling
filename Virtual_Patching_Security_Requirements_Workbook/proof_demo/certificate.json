@@ -1,0 +1,2505 @@
+{
+  "model_sha256": "6207c14b835e5b8dd9533d712520134e18875edef59cfddbc76cbec177f6cf20",
+  "rows": [
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": true,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "edge",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": true,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "direct",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": false,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": false,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": false,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": false,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": false,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": false
+      }
+    },
+    {
+      "baseline": true,
+      "protected": false,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": false,
+        "valid_object": true,
+        "valid_request": true
+      }
+    },
+    {
+      "baseline": true,
+      "protected": true,
+      "state": {
+        "authenticated": true,
+        "authorized_role": true,
+        "path": "local",
+        "same_tenant": true,
+        "target_match": true,
+        "valid_object": true,
+        "valid_request": true
+      }
+    }
+  ],
+  "schema": 1,
+  "scope": "finite Boolean abstract authorization model, 3 modeled paths",
+  "spec_sha256": "64ee1649649b28d82d66682e074342e6a92ed28555623066758cf2c70fa93db8",
+  "state_count": 192
+}

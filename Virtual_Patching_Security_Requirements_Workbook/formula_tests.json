@@ -1,0 +1,182 @@
+[
+  {
+    "label": "initial 224 controls",
+    "actual": 224,
+    "expected": 224
+  },
+  {
+    "label": "partial no evidence earns zero",
+    "actual": 0,
+    "expected": 0
+  },
+  {
+    "label": "whitespace N/A remains open",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "approved N/A excluded",
+    "actual": "N/A",
+    "expected": "N/A"
+  },
+  {
+    "label": "N/A weight zero",
+    "actual": 0,
+    "expected": 0
+  },
+  {
+    "label": "documented implemented",
+    "actual": 1,
+    "expected": 1
+  },
+  {
+    "label": "unrun independent test remains open",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "PoC status without artifact rejected",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "PoC complete status",
+    "actual": "PASS",
+    "expected": "PASS"
+  },
+  {
+    "label": "control direct verification",
+    "actual": "VERIFIED",
+    "expected": "VERIFIED"
+  },
+  {
+    "label": "classification downgrade remains open",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "rating 6 no score",
+    "actual": "n.a.",
+    "expected": "n.a."
+  },
+  {
+    "label": "rating 6 cannot show complete score",
+    "actual": "",
+    "expected": ""
+  },
+  {
+    "label": "valid ratings yield 100 percent",
+    "actual": 1,
+    "expected": 1
+  },
+  {
+    "label": "open gates block candidate despite score",
+    "actual": "NOT READY",
+    "expected": "NOT READY"
+  },
+  {
+    "label": "whitespace rating evidence rejected",
+    "actual": "n.a.",
+    "expected": "n.a."
+  },
+  {
+    "label": "claimed proof without independent evidence rejected",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "proof evidence shape accepted",
+    "actual": "PASS",
+    "expected": "PASS"
+  },
+  {
+    "label": "proof N/A not allowed for applicable FOR control",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "KEV low EPSS urgent",
+    "actual": "P0",
+    "expected": "P0"
+  },
+  {
+    "label": "urgent but untested release held",
+    "actual": "HOLD - SYNTHETIC EXAMPLE",
+    "expected": "HOLD - SYNTHETIC EXAMPLE"
+  },
+  {
+    "label": "local exploitation P0",
+    "actual": "P0",
+    "expected": "P0"
+  },
+  {
+    "label": "unknown input escalated",
+    "actual": "P1 REVIEW",
+    "expected": "P1 REVIEW"
+  },
+  {
+    "label": "stale EPSS escalated",
+    "actual": "P1 REVIEW",
+    "expected": "P1 REVIEW"
+  },
+  {
+    "label": "verified nonaffected",
+    "actual": "HOLD - SYNTHETIC EXAMPLE",
+    "expected": "HOLD - SYNTHETIC EXAMPLE"
+  },
+  {
+    "label": "risk calculation withheld without common basis",
+    "actual": "",
+    "expected": ""
+  },
+  {
+    "label": "risk reduction",
+    "actual": 70,
+    "expected": 70
+  },
+  {
+    "label": "net risk reduction",
+    "actual": 60,
+    "expected": 60
+  },
+  {
+    "label": "synthetic otherwise-ready record never released",
+    "actual": "HOLD - SYNTHETIC EXAMPLE",
+    "expected": "HOLD - SYNTHETIC EXAMPLE"
+  },
+  {
+    "label": "non-demo ready risk record eligible for review",
+    "actual": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW",
+    "expected": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW"
+  },
+  {
+    "label": "malformed criticality not complete",
+    "actual": "INCOMPLETE / REVIEW",
+    "expected": "INCOMPLETE / REVIEW"
+  },
+  {
+    "label": "malformed criticality release hold",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "wrong or duplicate control ID opens gate",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "wrong or duplicate test ID opens verification gate",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "correct test ID restores verification",
+    "actual": "VERIFIED",
+    "expected": "VERIFIED"
+  },
+  {
+    "label": "wrong proof ID opens gate",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  }
+]

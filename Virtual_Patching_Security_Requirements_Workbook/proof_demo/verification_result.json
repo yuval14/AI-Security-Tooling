@@ -1,0 +1,22 @@
+{
+  "states": 192,
+  "baseline_forbidden_witnesses": 45,
+  "benign_witnesses": 3,
+  "properties": [
+    "safety",
+    "benign preservation",
+    "activation binding",
+    "nonvacuity",
+    "domain completeness"
+  ],
+  "negative_tests_rejected": [
+    "direct-path bypass",
+    "benign overblock",
+    "missing state",
+    "duplicate state",
+    "wrong model hash",
+    "wrong spec hash",
+    "stale target activation"
+  ],
+  "limitations": "Finite abstract specification only. No executable guard binary, actual CVE, topology verification, checker soundness theorem, timing, concurrency or production proof."
+}

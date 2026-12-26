@@ -373,5 +373,120 @@
     "label": "security protection priority downgrade rejected",
     "actual": "OPEN",
     "expected": "OPEN"
+  },
+  {
+    "label": "unknown target trust held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "untrusted security target cannot self-patch",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "compromised enforcer cannot authorize release",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "missing independent enforcer evidence held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "untrusted security target independent guard permits review",
+    "actual": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW",
+    "expected": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW"
+  },
+  {
+    "label": "intact target independently reviewed host correction eligible",
+    "actual": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW",
+    "expected": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW"
+  },
+  {
+    "label": "security target not approved via ordinary assurance",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "duplicate canonical tuple incomplete",
+    "actual": "REVIEW MISSING / STALE",
+    "expected": "REVIEW MISSING / STALE"
+  },
+  {
+    "label": "duplicate canonical tuple holds release",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "duplicate cannot suppress urgent response",
+    "actual": "P0",
+    "expected": "P0"
+  },
+  {
+    "label": "urgent duplicate held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "distinct path does not collide",
+    "actual": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW",
+    "expected": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW"
+  },
+  {
+    "label": "dirty canonical key held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "public CVE pending feeds has local review",
+    "actual": "COMPLETE - LOCAL REVIEW",
+    "expected": "COMPLETE - LOCAL REVIEW"
+  },
+  {
+    "label": "public-CVE local route P1 review",
+    "actual": "P1 REVIEW",
+    "expected": "P1 REVIEW"
+  },
+  {
+    "label": "valid documented local route may enter authorized review",
+    "actual": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW",
+    "expected": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW"
+  },
+  {
+    "label": "actual available CVSS permitted",
+    "actual": "COMPLETE - LOCAL REVIEW",
+    "expected": "COMPLETE - LOCAL REVIEW"
+  },
+  {
+    "label": "invalid CVSS pending feed held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "fabricated zero EPSS pending feeds held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "public CVE mode requires CVE ID",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "complete verified nonaffected monitor",
+    "actual": "NO PATCH / MONITOR",
+    "expected": "NO PATCH / MONITOR"
+  },
+  {
+    "label": "incomplete VEX cannot monitor",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "incomplete VEX urgent review",
+    "actual": "P1 REVIEW",
+    "expected": "P1 REVIEW"
   }
 ]

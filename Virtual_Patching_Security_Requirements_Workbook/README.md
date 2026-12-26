@@ -21,14 +21,18 @@ VP-DIS-08 and VP-SEC-11 are Mandatory / Critical. VP-ENG-03 requires scoped, ind
 
 Security products themselves are protected assets, including WAF, firewalls, VPN, IDS/IPS, endpoint and virtual-patching platforms, and their OS, firmware, drivers and management/data planes. This requirement is not satisfied merely by improving their filtering functionality. Where target trust may fail, require independently trusted enforcement and independently verified prevention, normal security functions, failover and rollback. Unsupported or unverified coverage remains an explicit gap.
 
-Incident Evidence maps nine 2026 records (including two phases of one PeopleSoft campaign and one prospective AI-assisted threat report) to controls, verification cases and candidate defensive approaches. These are documented evidence and conditional counterfactuals, not proof that any particular VP product would have prevented a real attack.
+Incident Evidence maps 13 2026 records in 12 distinct incident/context groups (including two phases of one PeopleSoft campaign and one prospective AI-assisted threat report) to controls, verification cases and candidate defensive approaches. These are documented evidence and conditional counterfactuals, not proof that any particular VP product would have prevented a real attack.
+
+## Final technical peer review (v1.0)
+
+The final review hardens the trust boundary for security-control targets, including the VP platform itself. An untrusted target needs independently verified enforcement; an intact target may use separately checked host correction. Compromised or unknown enforcement, missing independent reviewer/evidence and duplicate canonical issue-asset-path tuples hold release. Pre-CVE and public-CVE/feeds-pending pathways explicitly distinguish exploitation, CVE assignment, public disclosure and fix availability. No urgency or evidence-field score authorizes automatic release. See [FINAL_PEER_REVIEW.md](./FINAL_PEER_REVIEW.md) for the eight implemented findings, remaining limitations and test results.
 
 ## Contents
 
-- `Virtual_Patching_Security_Requirements_Workbook_v1.0.xlsx`: editable master workbook, 21 sheets, 224 controls, 19 domains, 130 verification cases, 20 proof obligations and 120 catalog references and 9 incident-evidence records with primary-source links.
+- `Virtual_Patching_Security_Requirements_Workbook_v1.0.xlsx`: editable master workbook, 21 sheets, 224 controls, 19 domains, 130 verification cases, 20 proof obligations and 121 catalog references and 13 incident-evidence records with primary-source links.
 - `requirements.csv`, `sources.csv`, `control_traceability.csv`, `attack_vectors.csv`, `proof_obligations.csv`, `verification_cases.csv`, `risk_examples.csv`, `source_review.csv`, `incident_evidence.csv`: searchable snapshots; the workbook is the authoritative interactive assessment.
 - `proof_demo/`: self-contained finite abstract-model theorem, certificate generator, independent checker, certificate and verification output.
-- `METHODOLOGY.md`, `VALIDATION_REPORT.md`, `CHANGELOG.md`, `CITATION.cff`, `qa_summary.json`, `formula_tests.json`, `SHA256SUMS`: evidence boundaries, reproducibility and release metadata.
+- `METHODOLOGY.md`, `FINAL_PEER_REVIEW.md`, `VALIDATION_REPORT.md`, `CHANGELOG.md`, `CITATION.cff`, `qa_summary.json`, `formula_tests.json`, `SHA256SUMS`: evidence boundaries, reproducibility and release metadata.
 
 ## Evaluate a candidate
 

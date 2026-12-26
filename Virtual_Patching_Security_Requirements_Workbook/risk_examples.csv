@@ -1,31 +1,31 @@
-﻿Issue ID,Asset / instance,Path ID,Attack vector,CVSS vector / version,CVSS severity 0-10,EPSS p (0-1),EPSS date (ISO),KEV,SSVC action,Local exploitation,Applicability / VEX,Reachable,Asset criticality 1-5,Business/safety impact 1-5,Effectiveness + regression,Proof state,Change authorization,Rollback readiness,Safety / operations approval,Evidence / rationale,Risk before,Risk after,Change-induced risk,Common unit/horizon/model,Decision date (ISO),Owner / decision ref,Priority,Sort key,Release disposition,Risk reduction,Net reduction,Input completeness
-DEMO-01,Synthetic public API,AV01,Network (N),CVSS sample score only,9.8,0.002,2026-12-26,Yes,Act,No,Affected,Yes,5,5,Not Tested,Required - Missing,Not Approved,Not Ready,Pending,Synthetic fixture; no production approval,,,,,2026-12-26,DEMO ONLY,P0,0,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE
-DEMO-02,Synthetic local service,AV04,Local (L),CVSS sample score only,6.8,0.01,2026-12-26,No,Track,Yes,Affected,Yes,3,3,Passed,Not Required - Approved,Approved,Ready,Approved,Synthetic fixture; no production approval,,,,,2026-12-26,DEMO ONLY,P0,0,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE
-DEMO-03,Synthetic isolated legacy,AV08,Context-specific,CVSS sample score only,9.8,0.7,2026-12-26,No,Attend,No,Affected,No,5,5,Not Tested,Required - Missing,Not Approved,Not Ready,Pending,Synthetic fixture; no production approval,,,,,2026-12-26,DEMO ONLY,P1,1,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE
-DEMO-04,Synthetic unknown asset,AV10,Context-specific,Unknown,,,,Unknown,Unknown,Unknown,Unknown,Unknown,,,Not Tested,Unknown,Not Approved,Not Ready,Pending,Missing inputs demonstration,,,,,2026-12-26,DEMO ONLY,P1 REVIEW,1,HOLD - SYNTHETIC EXAMPLE,,,REVIEW MISSING / STALE
-DEMO-05,Synthetic nonaffected build,AV07,Context-specific,CVSS sample score only,8.8,0.5,2026-12-26,No,Track,No,Not Affected - Verified,No,3,3,Not Tested,Unknown,Not Approved,Not Ready,Pending,Synthetic verified VEX example,,,,,2026-12-26,DEMO ONLY,P3,3,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE
-DEMO-06,Synthetic high severity exposed,AV01,Network (N),CVSS sample score only,9.1,0.15,2026-12-26,No,Attend,No,Affected,Yes,4,4,Passed,Required - Checked,Approved,Ready,Approved,Synthetic release-ready state only,,,,,2026-12-26,DEMO ONLY,P1,1,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE
-DEMO-07,Synthetic low risk exposed,AV02,Network (N),CVSS sample score only,4.2,0.001,2026-12-26,No,Track,No,Affected,Yes,2,2,Passed,Not Required - Approved,Approved,Ready,Approved,Synthetic fixture,,,,,2026-12-26,DEMO ONLY,P2,2,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE
-DEMO-08,Synthetic stale EPSS,AV03,Adjacent (A),CVSS sample score only,7.5,0.8,2026-11-01,No,Track,No,Affected,Yes,3,4,Not Tested,Unknown,Not Approved,Not Ready,Pending,Stale as of assessment date,,,,,2026-12-26,DEMO ONLY,P1 REVIEW,1,HOLD - SYNTHETIC EXAMPLE,,,REVIEW MISSING / STALE
-DEMO-09,Synthetic unknown KEV + reach,AV09,Context-specific,Unknown,,,,Unknown,Act,No,Unknown,Unknown,4,5,Failed,Required - Missing,Not Approved,Not Ready,Pending,Urgent but release blocked,,,,,2026-12-26,DEMO ONLY,P0,0,HOLD - SYNTHETIC EXAMPLE,,,REVIEW MISSING / STALE
-DEMO-10,Synthetic non-exposed assessed,AV02,Network (N),CVSS sample score only,5,0.01,2026-12-26,No,Track,No,Affected,No,2,2,Not Tested,Unknown,Not Approved,Not Ready,Pending,No current reachability; monitor drift,,,,,2026-12-26,DEMO ONLY,P3,3,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE
-INT-DEMO-01,Synthetic pre-CVE target,AV01,Network (N),NO PUBLIC CVE - DOCUMENTED,,,,Unknown,Attend,No,Affected,Yes,5,4,Passed,Not Required - Approved,Approved,Ready,Approved,"Synthetic no-CVE/no-fix evidence, for formula demonstration only",,,,,2026-12-26,DEMO ONLY,P1 REVIEW,1,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE - PRE-CVE REVIEW
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+﻿Issue ID,Asset / instance,Path ID,Attack vector,CVSS vector / version,CVSS severity 0-10,EPSS p (0-1),EPSS date (ISO),KEV,SSVC action,Local exploitation,Applicability / VEX,Reachable,Asset criticality 1-5,Business/safety impact 1-5,Effectiveness + regression,Proof state,Change authorization,Rollback readiness,Safety / operations approval,Evidence / rationale,Risk before,Risk after,Change-induced risk,Common unit/horizon/model,Decision date (ISO),Owner / decision ref,Priority,Sort key,Release disposition,Risk reduction,Net reduction,Input completeness,Target trust class,Enforcer assurance,Trust evidence / independent reviewer
+DEMO-01,Synthetic public API,AV01,Network (N),CVSS sample score only,9.8,0.002,2026-12-26,Yes,Act,No,Affected,Yes,5,5,Not Tested,Required - Missing,Not Approved,Not Ready,Pending,Synthetic fixture; no production approval,,,,,2026-12-26,DEMO ONLY,P0,0,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE,Other asset,Verified standard,Synthetic trust fixture; no actual approval
+DEMO-02,Synthetic local service,AV04,Local (L),CVSS sample score only,6.8,0.01,2026-12-26,No,Track,Yes,Affected,Yes,3,3,Passed,Not Required - Approved,Approved,Ready,Approved,Synthetic fixture; no production approval,,,,,2026-12-26,DEMO ONLY,P0,0,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE,Other asset,Verified standard,Synthetic trust fixture; no actual approval
+DEMO-03,Synthetic isolated legacy,AV08,Context-specific,CVSS sample score only,9.8,0.7,2026-12-26,No,Attend,No,Affected,No,5,5,Not Tested,Required - Missing,Not Approved,Not Ready,Pending,Synthetic fixture; no production approval,,,,,2026-12-26,DEMO ONLY,P1,1,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE,Other asset,Verified standard,Synthetic trust fixture; no actual approval
+DEMO-04,Synthetic unknown asset,AV10,Context-specific,Unknown,,,,Unknown,Unknown,Unknown,Unknown,Unknown,,,Not Tested,Unknown,Not Approved,Not Ready,Pending,Missing inputs demonstration,,,,,2026-12-26,DEMO ONLY,P1 REVIEW,1,HOLD - SYNTHETIC EXAMPLE,,,REVIEW MISSING / STALE,Other asset,Verified standard,Synthetic trust fixture; no actual approval
+DEMO-05,Synthetic nonaffected build,AV07,Context-specific,CVSS sample score only,8.8,0.5,2026-12-26,No,Track,No,Not Affected - Verified,No,3,3,Not Tested,Unknown,Not Approved,Not Ready,Pending,Synthetic verified VEX example,,,,,2026-12-26,DEMO ONLY,P3,3,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE,Other asset,Verified standard,Synthetic trust fixture; no actual approval
+DEMO-06,Synthetic high severity exposed,AV01,Network (N),CVSS sample score only,9.1,0.15,2026-12-26,No,Attend,No,Affected,Yes,4,4,Passed,Required - Checked,Approved,Ready,Approved,Synthetic release-ready state only,,,,,2026-12-26,DEMO ONLY,P1,1,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE,Other asset,Verified standard,Synthetic trust fixture; no actual approval
+DEMO-07,Synthetic low risk exposed,AV02,Network (N),CVSS sample score only,4.2,0.001,2026-12-26,No,Track,No,Affected,Yes,2,2,Passed,Not Required - Approved,Approved,Ready,Approved,Synthetic fixture,,,,,2026-12-26,DEMO ONLY,P2,2,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE,Other asset,Verified standard,Synthetic trust fixture; no actual approval
+DEMO-08,Synthetic stale EPSS,AV03,Adjacent (A),CVSS sample score only,7.5,0.8,2026-11-01,No,Track,No,Affected,Yes,3,4,Not Tested,Unknown,Not Approved,Not Ready,Pending,Stale as of assessment date,,,,,2026-12-26,DEMO ONLY,P1 REVIEW,1,HOLD - SYNTHETIC EXAMPLE,,,REVIEW MISSING / STALE,Other asset,Verified standard,Synthetic trust fixture; no actual approval
+DEMO-09,Synthetic unknown KEV + reach,AV09,Context-specific,Unknown,,,,Unknown,Act,No,Unknown,Unknown,4,5,Failed,Required - Missing,Not Approved,Not Ready,Pending,Urgent but release blocked,,,,,2026-12-26,DEMO ONLY,P0,0,HOLD - SYNTHETIC EXAMPLE,,,REVIEW MISSING / STALE,Other asset,Verified standard,Synthetic trust fixture; no actual approval
+DEMO-10,Synthetic non-exposed assessed,AV02,Network (N),CVSS sample score only,5,0.01,2026-12-26,No,Track,No,Affected,No,2,2,Not Tested,Unknown,Not Approved,Not Ready,Pending,No current reachability; monitor drift,,,,,2026-12-26,DEMO ONLY,P3,3,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE,Other asset,Verified standard,Synthetic trust fixture; no actual approval
+INT-DEMO-01,Synthetic pre-CVE target,AV01,Network (N),NO PUBLIC CVE - DOCUMENTED,,,,Unknown,Attend,No,Affected,Yes,5,4,Passed,Not Required - Approved,Approved,Ready,Approved,"Synthetic no-CVE/no-fix evidence, for formula demonstration only",,,,,2026-12-26,DEMO ONLY,P1 REVIEW,1,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE - PRE-CVE REVIEW,Security - untrusted,Verified independent,Synthetic trust fixture; no actual approval
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

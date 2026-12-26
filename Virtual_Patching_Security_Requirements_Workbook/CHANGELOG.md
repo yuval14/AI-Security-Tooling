@@ -13,3 +13,5 @@ Initial public release.
 - Clarified EOL/EOS protection within version 1.0: upgraded VP-OT-07 to Critical, expanded five related controls, linked attack vectors, strengthened verification and lifecycle/risk/coverage metrics, and regenerated synchronized evidence exports. No new control IDs or release version.
 
 - Clarified pre-CVE/no-vendor-fix prevention and virtual patching of security products themselves (including WAF OS/firmware, management plane). Upgraded VP-DIS-08 and VP-SEC-11 to Critical, aligned existing control/test IDs, hardened pre-CVE review and synthetic-example gates, and added nine incident evidence records. Version remains 1.0.
+
+- Final technical peer review: explicit independent enforcement trust gate, canonical tuple duplicate holds, public-CVE feeds-pending route, incomplete-input review, formal proof scope/target trust, 4 additional incident contexts, source deduplication and bibliography correction; 98 regression assertions passed. Version remains 1.0. See FINAL_PEER_REVIEW.md.

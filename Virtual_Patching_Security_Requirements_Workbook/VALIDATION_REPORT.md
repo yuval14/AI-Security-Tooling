@@ -16,17 +16,17 @@ Review date: 2026-12-26.
 | Threat / knowledge / proof control-to-test reciprocal gaps | 0 |
 | Proof obligations | 20 |
 | Illustrative attack vectors / threat scenarios | 10 / 32 |
-| Sources | 120 |
-| Source access | 97 directly readable, 14 original access limited and metadata/alternate corroborated, 9 supplementary sources |
-| Excel formulas / regression assertions | 1902 / 75 |
-| Internal source hyperlinks | 488 clickable external references |
+| Sources | 121 |
+| Source access | Per-source status in Source Review; targeted final rechecks, prior access limitations retained |
+| Excel formulas / regression assertions | 1902 / 98 |
+| Internal source hyperlinks | 511 clickable external references (21 incident links) |
 | Open XML ZIP integrity / workbook reopen | Passed |
 | Formula errors in stored outcomes | 0 |
 | Workbook and worksheet protection | None |
 | Baseline vendor results | All unassessed; no approval |
 | Formal demonstration | 192 states, 45 modeled forbidden-effect baseline witnesses, 3 benign witnesses, 7 negative certificates rejected |
 
-The formula regression assertions include evidence and whitespace rejection, N/A scope approval, unrun and unevidenced verification, malformed ratings, attempted control classification downgrade, proof evidence/rationale gate, zero-day/unknown/stale risk handling, independent release hold and comparable risk reduction. See formula_tests.json for exact tests and expected/actual outcomes. The workbook was recalculated and reopened with an independent Excel file parser; a native desktop Excel instance was not available. All 20 sheets were rendered and visually reviewed through representative ranges; no claim of full visual inspection of every scrolled cell is made.
+The formula regression assertions include evidence and whitespace rejection, N/A scope approval, unrun and unevidenced verification, malformed ratings, attempted control classification downgrade, proof evidence/rationale gate, zero-day/unknown/stale risk handling, independent release hold and comparable risk reduction. See formula_tests.json for exact tests and expected/actual outcomes. The workbook was recalculated and reopened with an independent Excel file parser; a native desktop Excel instance was not available. All baseline sheets were rendered and visually reviewed through representative ranges; no claim of full visual inspection of every scrolled cell is made.
 
 ## Final release peer-review findings
 
@@ -54,6 +54,10 @@ VP-DIS-08 and VP-SEC-11 became Critical without adding IDs or duplicate scoring.
 The Incident Evidence tab contains nine records from public sources (including two phases of one campaign and one prospective report). The review distinguishes observed exploitation, documented temporary mitigation, pre-CVE assignment, pre-public-disclosure and hypothetical preventive controls. No retrospective product efficacy is asserted. All mapped control IDs have reciprocal direct verification coverage; incident references are separate from the 120 catalog references.
 
 There are still 224 controls, 130 verification cases and 20 proof obligations. The 1902 formulas retain their original positions; 60 cells in Risk Prioritization were intentionally modified. All 75 calculation regression assertions passed, including P0/P1 review without public scores, invalid score rejection, synthetic gating, missing approval/proof/regression rejection and independent security control verification. Formula tests check evidence-field logic on synthetic inputs; they do not establish proof authenticity, vendor capability or actual security outcomes. The workbook was reopened and affected ranges rendered; native desktop Excel and vendor lab testing were unavailable.
+
+## Final technical peer review (current v1.0)
+
+The earlier EOL and pre-CVE sections above record historical validation checkpoints. The current final review supersedes those counts: 121 catalog references, 13 incident evidence rows in 12 groups, 511 source hyperlinks, 1902 formula positions, 90 intentionally changed formula cells relative to the immediately preceding workbook, 98 successful regression assertions. Added explicit trust inputs, duplicate canonical risk tuple holds and a documented public-CVE/feeds-pending route. All control IDs and formal obligation IDs remain unchanged, with no physical product testing implied. See [FINAL_PEER_REVIEW.md](./FINAL_PEER_REVIEW.md) for findings, dispositions and qualifications.
 
 ## Residual limitations and readiness
 

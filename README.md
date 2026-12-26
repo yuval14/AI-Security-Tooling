@@ -94,7 +94,7 @@ The material addresses data exposure, shadow AI, prompt injection, unsafe integr
 - [Workbook page](./Virtual_Patching_Security_Requirements_Workbook/)
 - [Download Excel workbook](./Virtual_Patching_Security_Requirements_Workbook/Virtual_Patching_Security_Requirements_Workbook_v1.0.xlsx)
 
-A vendor-neutral evaluation and procurement framework for virtual patching, exploit mitigation, vulnerability operations, attack-path coverage, risk-based patch prioritization, formal assurance, independent verification, and safe release governance. Includes 224 requirements, 130 verification cases, 20 proof obligations, 120 references, and a reproducible finite-model demonstration.
+A vendor-neutral evaluation and procurement framework for virtual patching, exploit mitigation, vulnerability operations, attack-path coverage, risk-based patch prioritization, formal assurance, independent verification, and safe release governance. Includes 224 requirements, 130 verification cases, 20 proof obligations, 124 references, and a reproducible finite-model demonstration.
 
 ## How to Use the Tools
 

@@ -17,3 +17,5 @@ Initial public release.
 - Final technical peer review: explicit independent enforcement trust gate, canonical tuple duplicate holds, public-CVE feeds-pending route, incomplete-input review, formal proof scope/target trust, 4 additional incident contexts, source deduplication and bibliography correction; 98 regression assertions passed. Version remains 1.0. See FINAL_PEER_REVIEW.md.
 
 - 2026-12-27: clarified EDR/XDR protection and expanded embedded runtime/firmware integrity, exact target binding, pre-effect prevention, signing/secure boot and recovery, evidence freshness and SOC telemetry. Added Red Balloon Security as an unverified adjacent candidate plus three sources; 224 controls, 130 PoCs, 20 proof obligations and version 1.0 unchanged.
+
+- 2026-12-27: simplified repository and ZIP layout. Excel, README and ZIP remain at project root; all supporting materials moved to supporting_materials/. No changes to workbook bytes or document version 1.0.

@@ -8,8 +8,11 @@ Vendor-neutral requirements and evaluation framework for temporary exploit-speci
 
 ## Download
 
+The Excel workbook is all a practitioner needs to start an evaluation. The full ZIP includes the workbook, documentation, source exports, verification records, and the reproducible abstract proof demonstration in the same directory layout.
+
 - [Excel workbook](./Virtual_Patching_Security_Requirements_Workbook_v1.0.xlsx)
 - [Complete release package](./Virtual_Patching_Security_Requirements_v1.0_GitHub_Package.zip)
+- [Supporting materials](./supporting_materials/): source CSVs, methodology, peer review, validation, proof demonstration, citation and checksums.
 
 ## End-of-life (EOL) and end-of-security-support (EOS) coverage
 
@@ -25,7 +28,7 @@ Incident Evidence maps 13 2026 records in 12 distinct incident/context groups (i
 
 ## Final technical peer review (v1.0)
 
-The final review hardens the trust boundary for security-control targets, including the VP platform itself. An untrusted target needs independently verified enforcement; an intact target may use separately checked host correction. Compromised or unknown enforcement, missing independent reviewer/evidence and duplicate canonical issue-asset-path tuples hold release. Pre-CVE and public-CVE/feeds-pending pathways explicitly distinguish exploitation, CVE assignment, public disclosure and fix availability. No urgency or evidence-field score authorizes automatic release. See [FINAL_PEER_REVIEW.md](./FINAL_PEER_REVIEW.md) for the eight implemented findings, remaining limitations and test results.
+The final review hardens the trust boundary for security-control targets, including the VP platform itself. An untrusted target needs independently verified enforcement; an intact target may use separately checked host correction. Compromised or unknown enforcement, missing independent reviewer/evidence and duplicate canonical issue-asset-path tuples hold release. Pre-CVE and public-CVE/feeds-pending pathways explicitly distinguish exploitation, CVE assignment, public disclosure and fix availability. No urgency or evidence-field score authorizes automatic release. See [FINAL_PEER_REVIEW.md](./supporting_materials/FINAL_PEER_REVIEW.md) for the eight implemented findings, remaining limitations and test results.
 
 ## Firmware and embedded runtime defense
 
@@ -34,9 +37,9 @@ VP-SEC-11 explicitly covers EDR/XDR sensor, agent, collector, management and aut
 ## Contents
 
 - `Virtual_Patching_Security_Requirements_Workbook_v1.0.xlsx`: editable master workbook, 21 sheets, 224 controls, 19 domains, 130 verification cases, 20 proof obligations and 124 catalog references and 13 incident-evidence records with primary-source links.
-- `requirements.csv`, `sources.csv`, `control_traceability.csv`, `attack_vectors.csv`, `proof_obligations.csv`, `verification_cases.csv`, `risk_examples.csv`, `source_review.csv`, `incident_evidence.csv`: searchable snapshots; the workbook is the authoritative interactive assessment.
-- `proof_demo/`: self-contained finite abstract-model theorem, certificate generator, independent checker, certificate and verification output.
-- `METHODOLOGY.md`, `FINAL_PEER_REVIEW.md`, `VALIDATION_REPORT.md`, `CHANGELOG.md`, `CITATION.cff`, `qa_summary.json`, `formula_tests.json`, `SHA256SUMS`: evidence boundaries, reproducibility and release metadata.
+- In [supporting_materials/](./supporting_materials/): `requirements.csv`, `sources.csv`, `control_traceability.csv`, `attack_vectors.csv`, `proof_obligations.csv`, `verification_cases.csv`, `risk_examples.csv`, `source_review.csv`, `incident_evidence.csv`: searchable snapshots; the workbook is the authoritative interactive assessment.
+- [supporting_materials/proof_demo/](./supporting_materials/proof_demo/): self-contained finite abstract-model theorem, certificate generator, independent checker, certificate and verification output.
+- In supporting_materials/: `METHODOLOGY.md`, `FINAL_PEER_REVIEW.md`, `VALIDATION_REPORT.md`, `CHANGELOG.md`, `CITATION.cff`, `qa_summary.json`, `formula_tests.json`, `SHA256SUMS`: evidence boundaries, reproducibility and release metadata.
 
 ## Evaluate a candidate
 
@@ -52,15 +55,25 @@ VP-SEC-11 explicitly covers EDR/XDR sensor, agent, collector, management and aut
 With Python 3 (standard library only):
 
 ```sh
-cd proof_demo
+cd supporting_materials/proof_demo
 python3 model.py
 python3 verify.py
 ```
 
 The model is a deliberately finite abstract authorization guard, not a real product or a CVE exploit. It establishes defined properties on 192 Boolean/path states, not real-world comprehensive exploit prevention. All product/workbook PoC outcomes and proof evidence are deliberately unassessed.
 
+## Verify package integrity
+
+From the project directory (or extracted ZIP root), run:
+
+```sh
+sha256sum -c supporting_materials/SHA256SUMS
+```
+
+The manifest covers all included files except itself; the ZIP is an archive of the same files.
+
 ## License and responsible use
 
-Copyright (c) 2026 Yuval Sinay. The repository [Responsible Cybersecurity Use License](../LICENSE) controls use; a copy is included in the portable package as [LICENSE](./LICENSE). Third-party sources remain subject to their own terms. Use is limited to lawful, ethical, authorized, defensive and protective purposes. Test in a controlled laboratory with documented authorization, independent validation and safety safeguards. No product endorsement, assurance certification or institutional approval is implied.
+Copyright (c) 2026 Yuval Sinay. The repository [Responsible Cybersecurity Use License](../LICENSE) controls use; a copy is included in the portable package as [LICENSE](./supporting_materials/LICENSE). Third-party sources remain subject to their own terms. Use is limited to lawful, ethical, authorized, defensive and protective purposes. Test in a controlled laboratory with documented authorization, independent validation and safety safeguards. No product endorsement, assurance certification or institutional approval is implied.
 
-This release contains public references, synthetic examples, and a bounded abstract proof demonstration. No vendor has been empirically evaluated or ranked on the basis of public claims. See [VALIDATION_REPORT.md](./VALIDATION_REPORT.md) for review findings, regression tests and remaining limitations.
+This release contains public references, synthetic examples, and a bounded abstract proof demonstration. No vendor has been empirically evaluated or ranked on the basis of public claims. See [VALIDATION_REPORT.md](./supporting_materials/VALIDATION_REPORT.md) for review findings, regression tests and remaining limitations.

@@ -5,6 +5,11 @@
     "expected": 224
   },
   {
+    "label": "critical gaps include EOL",
+    "actual": 121,
+    "expected": 121
+  },
+  {
     "label": "partial no evidence earns zero",
     "actual": 0,
     "expected": 0
@@ -176,6 +181,56 @@
   },
   {
     "label": "wrong proof ID opens gate",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "EOL requirement is critical",
+    "actual": "Critical",
+    "expected": "Critical"
+  },
+  {
+    "label": "EOL baseline critical",
+    "actual": "Critical",
+    "expected": "Critical"
+  },
+  {
+    "label": "EOL baseline open",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "EOL claim without evidence earns zero",
+    "actual": 0,
+    "expected": 0
+  },
+  {
+    "label": "EOL unsupported/unsubstantiated status open",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "evidence fields completed",
+    "actual": "MET",
+    "expected": "MET"
+  },
+  {
+    "label": "EOL independent test still required",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "EOL test claim without artifacts open",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "EOL independent test evidence fields complete",
+    "actual": "VERIFIED",
+    "expected": "VERIFIED"
+  },
+  {
+    "label": "EOL priority downgrade rejected",
     "actual": "OPEN",
     "expected": "OPEN"
   }

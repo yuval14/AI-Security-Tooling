@@ -8,7 +8,7 @@ Review date: 2026-12-26.
 |---|---|
 | Master catalog and stable control IDs, 23 columns | Preserved |
 | Total controls / domains | 224 / 19 |
-| Mandatory / recommended / critical (priority overlaps levels) | 213 / 11 / 120 |
+| Mandatory / recommended / critical (priority overlaps levels) | 213 / 11 / 121 |
 | Exact duplicated requirement text | 0 |
 | Umbrella controls excluded from duplicate weight | 8 |
 | Direct verification coverage | 224 of 224 |
@@ -18,7 +18,7 @@ Review date: 2026-12-26.
 | Illustrative attack vectors / threat scenarios | 10 / 32 |
 | Sources | 120 |
 | Source access | 97 directly readable, 14 original access limited and metadata/alternate corroborated, 9 supplementary sources |
-| Excel formulas / regression assertions | 1902 / 36 |
+| Excel formulas / regression assertions | 1902 / 47 |
 | Internal source hyperlinks | 488 clickable external references |
 | Open XML ZIP integrity / workbook reopen | Passed |
 | Formula errors in stored outcomes | 0 |
@@ -39,10 +39,16 @@ The formula regression assertions include evidence and whitespace rejection, N/A
 | PR-05 | Release metadata and reproducibility require alignment | Author and version set in visible headers and core file metadata, citation metadata reconciled, public package and digest regenerated. |
 | PR-06 | Evidence strength varies by source and no product has been verified | Source register retains direct/alternate access limitation; all vendor/control/PoC/proof statuses remain unassessed. No product assurance claim. |
 
-All 36 regression assertions passed in the local spreadsheet calculation engine. The phase-specific condition guards are intentional: they enforce required evidence, valid approvals, exact IDs and release prerequisites. No native desktop Excel runtime was available. All original worksheet cell styles, tables, validations, merge ranges and panes were preserved; affected views were rendered again.
+All 47 regression assertions passed in the local spreadsheet calculation engine. The phase-specific condition guards are intentional: they enforce required evidence, valid approvals, exact IDs and release prerequisites. No native desktop Excel runtime was available. All original worksheet cell styles, tables, validations, merge ranges and panes were preserved; affected views were rendered again.
+
+## EOL/EOS scope clarification (same release version 1.0)
+
+The prior workbook addressed EOL constraints but did not explicitly require independently verified prevention across all in-scope unsupported assets. VP-OT-07 is now Mandatory / Critical, with exact-build and path testing, applicable no-agent/no-reboot alternatives, safe rollback and permanent replacement/retirement planning. VP-GOV-08, VP-DIS-02, VP-DIS-10, VP-RUN-10 and VP-RISK-05 align inventory/coverage/lifecycle and risk decisions. E14, E25, E53, E60, E76 and E122 were strengthened; T19/T20, seven illustrative attack-path records, protocol coverage, metrics, risk policy and vendor evidence criteria were aligned. The EOL/EOS support-status triage is an explicit manual risk-review requirement; the existing risk calculator formulas and inputs remain unchanged. No additional controls, test IDs, formal proof claims or sources were added.
+
+The update preserved all 1902 original formulas, stable IDs, worksheet layout, styles and protections-off baseline. Affected views were rendered and reviewed, the file reopened, and 47 calculation regression assertions passed, including EOL gate, missing evidence, independent verification and classification downgrade checks. Formula checks validate evidence-field logic, not the actual authenticity or effectiveness of submitted evidence. Native desktop Excel and vendor lab testing were not available.
 
 ## Residual limitations and readiness
 
-Prepared as the first public release under the destination repository's existing Responsible Cybersecurity Use License. Recheck the 14 limited-access sources before relying on detailed scholarly or normative claims. Some requirements are intentionally architecture-specific; scope must be configured and authorized. No field assessment, product lab trial, real patch formal verification, quantitative local risk calibration or live GitHub publication is implied. The demonstrator tests an abstract model, not a vendor implementation. Entries in proof/PoC sheets remain open or not run; the release gate remains open.
+Prepared as the first public release under the destination repository's existing Responsible Cybersecurity Use License. Recheck the 14 limited-access sources before relying on detailed scholarly or normative claims. Some requirements are intentionally architecture-specific; scope must be configured and authorized. No field assessment, product lab trial, real patch formal verification, quantitative local risk calibration is implied. The demonstrator tests an abstract model, not a vendor implementation. Entries in proof/PoC sheets remain open or not run; the release gate remains open.
 
 This is an internal peer-style quality review, not independent external academic peer review.

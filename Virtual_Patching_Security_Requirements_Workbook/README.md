@@ -11,6 +11,10 @@ Vendor-neutral requirements and evaluation framework for temporary exploit-speci
 - [Excel workbook](./Virtual_Patching_Security_Requirements_Workbook_v1.0.xlsx)
 - [Complete release package](./Virtual_Patching_Security_Requirements_v1.0_GitHub_Package.zip)
 
+## End-of-life (EOL) and end-of-security-support (EOS) coverage
+
+The existing mandatory control VP-OT-07 is Critical and applies to all in-scope unsupported IT, OT/ICS, IoT, embedded, networking, application and virtual/cloud assets. Require exact-build and attack-path prevention evidence, benign workload continuity, and no-agent/no-reboot alternatives and offline recovery where applicable. Unsupported, partial, detection-only and unknown protection remain gaps, not N/A. Record vendor lifecycle and extended support evidence, reassess risk after lifecycle changes, report EOL coverage separately, and maintain approved expiry and permanent upgrade/replacement/retirement paths. E14 and related verification cases define the required laboratory evidence; no vendor is deemed compliant without testing.
+
 ## Contents
 
 - `Virtual_Patching_Security_Requirements_Workbook_v1.0.xlsx`: editable master workbook, 20 sheets, 224 controls, 19 domains, 130 verification cases, 20 proof obligations and 120 references.

@@ -5,9 +5,9 @@
     "expected": 224
   },
   {
-    "label": "critical gaps include EOL",
-    "actual": 121,
-    "expected": 121
+    "label": "critical gaps include EOL, pre-CVE and security controls",
+    "actual": 123,
+    "expected": 123
   },
   {
     "label": "partial no evidence earns zero",
@@ -231,6 +231,146 @@
   },
   {
     "label": "EOL priority downgrade rejected",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "pre-CVE demo completeness",
+    "actual": "COMPLETE - PRE-CVE REVIEW",
+    "expected": "COMPLETE - PRE-CVE REVIEW"
+  },
+  {
+    "label": "pre-CVE urgency",
+    "actual": "P1 REVIEW",
+    "expected": "P1 REVIEW"
+  },
+  {
+    "label": "pre-CVE demo always held",
+    "actual": "HOLD - SYNTHETIC EXAMPLE",
+    "expected": "HOLD - SYNTHETIC EXAMPLE"
+  },
+  {
+    "label": "demo ID held even with approval",
+    "actual": "HOLD - SYNTHETIC EXAMPLE",
+    "expected": "HOLD - SYNTHETIC EXAMPLE"
+  },
+  {
+    "label": "authorized pre-CVE case eligible only for review",
+    "actual": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW",
+    "expected": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW"
+  },
+  {
+    "label": "pre-CVE exploitation urgent",
+    "actual": "P0",
+    "expected": "P0"
+  },
+  {
+    "label": "fabricated zero EPSS blocks pre-CVE exception",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "absent EPSS restored",
+    "actual": "COMPLETE - PRE-CVE REVIEW",
+    "expected": "COMPLETE - PRE-CVE REVIEW"
+  },
+  {
+    "label": "pre-CVE incomplete E held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "pre-CVE incomplete A held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "pre-CVE incomplete I held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "pre-CVE incomplete K held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "pre-CVE incomplete U held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "pre-CVE incomplete Q held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "pre-CVE incomplete P held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "pre-CVE incomplete R held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "pre-CVE incomplete S held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "pre-CVE incomplete T held",
+    "actual": "HOLD / REVIEW",
+    "expected": "HOLD / REVIEW"
+  },
+  {
+    "label": "pre-CVE verified release review restores eligibility",
+    "actual": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW",
+    "expected": "ELIGIBLE FOR AUTHORIZED RELEASE REVIEW"
+  },
+  {
+    "label": "pre-CVE intake critical",
+    "actual": "Critical",
+    "expected": "Critical"
+  },
+  {
+    "label": "security product protection critical",
+    "actual": "Critical",
+    "expected": "Critical"
+  },
+  {
+    "label": "security protection baseline critical",
+    "actual": "Critical",
+    "expected": "Critical"
+  },
+  {
+    "label": "security control claim without evidence earns zero",
+    "actual": 0,
+    "expected": 0
+  },
+  {
+    "label": "security control baseline open",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "security protection independent PoC required",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "security test claim without artifacts held",
+    "actual": "OPEN",
+    "expected": "OPEN"
+  },
+  {
+    "label": "security control independent PoC verifies",
+    "actual": "VERIFIED",
+    "expected": "VERIFIED"
+  },
+  {
+    "label": "security protection priority downgrade rejected",
     "actual": "OPEN",
     "expected": "OPEN"
   }

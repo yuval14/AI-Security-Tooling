@@ -11,3 +11,5 @@ Initial public release.
 - Reproducible finite-model demonstration, independent certificate checker, negative tests, source and validation records.
 
 - Clarified EOL/EOS protection within version 1.0: upgraded VP-OT-07 to Critical, expanded five related controls, linked attack vectors, strengthened verification and lifecycle/risk/coverage metrics, and regenerated synchronized evidence exports. No new control IDs or release version.
+
+- Clarified pre-CVE/no-vendor-fix prevention and virtual patching of security products themselves (including WAF OS/firmware, management plane). Upgraded VP-DIS-08 and VP-SEC-11 to Critical, aligned existing control/test IDs, hardened pre-CVE review and synthetic-example gates, and added nine incident evidence records. Version remains 1.0.

@@ -8,7 +8,7 @@ Review date: 2026-12-26.
 |---|---|
 | Master catalog and stable control IDs, 23 columns | Preserved |
 | Total controls / domains | 224 / 19 |
-| Mandatory / recommended / critical (priority overlaps levels) | 213 / 11 / 121 |
+| Mandatory / recommended / critical (priority overlaps levels) | 213 / 11 / 123 |
 | Exact duplicated requirement text | 0 |
 | Umbrella controls excluded from duplicate weight | 8 |
 | Direct verification coverage | 224 of 224 |
@@ -18,7 +18,7 @@ Review date: 2026-12-26.
 | Illustrative attack vectors / threat scenarios | 10 / 32 |
 | Sources | 120 |
 | Source access | 97 directly readable, 14 original access limited and metadata/alternate corroborated, 9 supplementary sources |
-| Excel formulas / regression assertions | 1902 / 47 |
+| Excel formulas / regression assertions | 1902 / 75 |
 | Internal source hyperlinks | 488 clickable external references |
 | Open XML ZIP integrity / workbook reopen | Passed |
 | Formula errors in stored outcomes | 0 |
@@ -46,6 +46,14 @@ All 47 regression assertions passed in the local spreadsheet calculation engine.
 The prior workbook addressed EOL constraints but did not explicitly require independently verified prevention across all in-scope unsupported assets. VP-OT-07 is now Mandatory / Critical, with exact-build and path testing, applicable no-agent/no-reboot alternatives, safe rollback and permanent replacement/retirement planning. VP-GOV-08, VP-DIS-02, VP-DIS-10, VP-RUN-10 and VP-RISK-05 align inventory/coverage/lifecycle and risk decisions. E14, E25, E53, E60, E76 and E122 were strengthened; T19/T20, seven illustrative attack-path records, protocol coverage, metrics, risk policy and vendor evidence criteria were aligned. The EOL/EOS support-status triage is an explicit manual risk-review requirement; the existing risk calculator formulas and inputs remain unchanged. No additional controls, test IDs, formal proof claims or sources were added.
 
 The update preserved all 1902 original formulas, stable IDs, worksheet layout, styles and protections-off baseline. Affected views were rendered and reviewed, the file reopened, and 47 calculation regression assertions passed, including EOL gate, missing evidence, independent verification and classification downgrade checks. Formula checks validate evidence-field logic, not the actual authenticity or effectiveness of submitted evidence. Native desktop Excel and vendor lab testing were not available.
+
+## Pre-CVE and security control protection clarification (same release 1.0)
+
+VP-DIS-08 and VP-SEC-11 became Critical without adding IDs or duplicate scoring. VP-ENG-03 requires prevention independently verified on a no-CVE/no-fix fixture, not mere registration or detection. VP-SEC-11 requires prevention of vulnerabilities in security controls themselves including their operating systems, firmware, drivers and management/data planes, not merely more filtering rules. E58, E64, E98 and related tests cover stable identities, verified prevention, independent trust, continuity, rollback and disclosure. T02 and T15, proof applicability, risk policy, metrics and attack-vector mapping were aligned.
+
+The Incident Evidence tab contains nine records from public sources (including two phases of one campaign and one prospective report). The review distinguishes observed exploitation, documented temporary mitigation, pre-CVE assignment, pre-public-disclosure and hypothetical preventive controls. No retrospective product efficacy is asserted. All mapped control IDs have reciprocal direct verification coverage; incident references are separate from the 120 catalog references.
+
+There are still 224 controls, 130 verification cases and 20 proof obligations. The 1902 formulas retain their original positions; 60 cells in Risk Prioritization were intentionally modified. All 75 calculation regression assertions passed, including P0/P1 review without public scores, invalid score rejection, synthetic gating, missing approval/proof/regression rejection and independent security control verification. Formula tests check evidence-field logic on synthetic inputs; they do not establish proof authenticity, vendor capability or actual security outcomes. The workbook was reopened and affected ranges rendered; native desktop Excel and vendor lab testing were unavailable.
 
 ## Residual limitations and readiness
 

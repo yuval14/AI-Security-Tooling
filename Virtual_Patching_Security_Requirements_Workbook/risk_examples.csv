@@ -9,7 +9,7 @@ DEMO-07,Synthetic low risk exposed,AV02,Network (N),CVSS sample score only,4.2,0
 DEMO-08,Synthetic stale EPSS,AV03,Adjacent (A),CVSS sample score only,7.5,0.8,2026-11-01,No,Track,No,Affected,Yes,3,4,Not Tested,Unknown,Not Approved,Not Ready,Pending,Stale as of assessment date,,,,,2026-12-26,DEMO ONLY,P1 REVIEW,1,HOLD - SYNTHETIC EXAMPLE,,,REVIEW MISSING / STALE
 DEMO-09,Synthetic unknown KEV + reach,AV09,Context-specific,Unknown,,,,Unknown,Act,No,Unknown,Unknown,4,5,Failed,Required - Missing,Not Approved,Not Ready,Pending,Urgent but release blocked,,,,,2026-12-26,DEMO ONLY,P0,0,HOLD - SYNTHETIC EXAMPLE,,,REVIEW MISSING / STALE
 DEMO-10,Synthetic non-exposed assessed,AV02,Network (N),CVSS sample score only,5,0.01,2026-12-26,No,Track,No,Affected,No,2,2,Not Tested,Unknown,Not Approved,Not Ready,Pending,No current reachability; monitor drift,,,,,2026-12-26,DEMO ONLY,P3,3,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE
-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+INT-DEMO-01,Synthetic pre-CVE target,AV01,Network (N),NO PUBLIC CVE - DOCUMENTED,,,,Unknown,Attend,No,Affected,Yes,5,4,Passed,Not Required - Approved,Approved,Ready,Approved,"Synthetic no-CVE/no-fix evidence, for formula demonstration only",,,,,2026-12-26,DEMO ONLY,P1 REVIEW,1,HOLD - SYNTHETIC EXAMPLE,,,COMPLETE - PRE-CVE REVIEW
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

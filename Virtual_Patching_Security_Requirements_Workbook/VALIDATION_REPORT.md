@@ -16,10 +16,10 @@ Review date: 2026-12-26.
 | Threat / knowledge / proof control-to-test reciprocal gaps | 0 |
 | Proof obligations | 20 |
 | Illustrative attack vectors / threat scenarios | 10 / 32 |
-| Sources | 121 |
+| Sources | 124 |
 | Source access | Per-source status in Source Review; targeted final rechecks, prior access limitations retained |
 | Excel formulas / regression assertions | 1902 / 98 |
-| Internal source hyperlinks | 511 clickable external references (21 incident links) |
+| Internal source hyperlinks | 518 clickable external references (21 incident links) |
 | Open XML ZIP integrity / workbook reopen | Passed |
 | Formula errors in stored outcomes | 0 |
 | Workbook and worksheet protection | None |
@@ -58,6 +58,10 @@ There are still 224 controls, 130 verification cases and 20 proof obligations. T
 ## Final technical peer review (current v1.0)
 
 The earlier EOL and pre-CVE sections above record historical validation checkpoints. The current final review supersedes those counts: 121 catalog references, 13 incident evidence rows in 12 groups, 511 source hyperlinks, 1902 formula positions, 90 intentionally changed formula cells relative to the immediately preceding workbook, 98 successful regression assertions. Added explicit trust inputs, duplicate canonical risk tuple holds and a documented public-CVE/feeds-pending route. All control IDs and formal obligation IDs remain unchanged, with no physical product testing implied. See [FINAL_PEER_REVIEW.md](./FINAL_PEER_REVIEW.md) for findings, dispositions and qualifications.
+
+## Firmware/runtime defense follow-up (2026-12-27, unchanged v1.0)
+
+The follow-up preserves all 224 controls, 130 PoCs and 20 formal proof obligations; adds no new control/test IDs or formulas. Explicit EDR/XDR product boundaries and scoped runtime-integrity/firmware controls and PoC evidence were clarified. Three distinct reference records and one unverified candidate were appended (124 catalog sources, 25 candidates, 518 hyperlinks). All 1902 formula positions, expressions and recalculated baseline results are identical. The 98 existing synthetic regression assertions passed again. Affected ranges rendered; workbook reopened with all protections disabled. No independent vendor testing or native desktop Excel execution. Earlier counts describe historical checkpoints.
 
 ## Residual limitations and readiness
 

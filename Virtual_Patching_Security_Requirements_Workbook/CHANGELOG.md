@@ -15,3 +15,5 @@ Initial public release.
 - Clarified pre-CVE/no-vendor-fix prevention and virtual patching of security products themselves (including WAF OS/firmware, management plane). Upgraded VP-DIS-08 and VP-SEC-11 to Critical, aligned existing control/test IDs, hardened pre-CVE review and synthetic-example gates, and added nine incident evidence records. Version remains 1.0.
 
 - Final technical peer review: explicit independent enforcement trust gate, canonical tuple duplicate holds, public-CVE feeds-pending route, incomplete-input review, formal proof scope/target trust, 4 additional incident contexts, source deduplication and bibliography correction; 98 regression assertions passed. Version remains 1.0. See FINAL_PEER_REVIEW.md.
+
+- 2026-12-27: clarified EDR/XDR protection and expanded embedded runtime/firmware integrity, exact target binding, pre-effect prevention, signing/secure boot and recovery, evidence freshness and SOC telemetry. Added Red Balloon Security as an unverified adjacent candidate plus three sources; 224 controls, 130 PoCs, 20 proof obligations and version 1.0 unchanged.

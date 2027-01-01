@@ -96,6 +96,13 @@ The material addresses data exposure, shadow AI, prompt injection, unsafe integr
 
 A vendor-neutral evaluation and procurement framework for virtual patching, exploit mitigation, vulnerability operations, attack-path coverage, risk-based patch prioritization, formal assurance, independent verification, and safe release governance. Includes 224 requirements, 130 verification cases, 20 proof obligations, 124 references, and a reproducible finite-model demonstration.
 
+### Remote Browser Isolation (RBI) Security Requirements Workbook
+
+- [Workbook page](./RBI_Security_Requirements_Workbook/)
+- [Download Excel workbook](./RBI_Security_Requirements_Workbook/RBI_Security_Requirements_Workbook_v1.0.xlsx)
+
+A workbook for documenting and evaluating Remote Browser Isolation security requirements.
+
 ## How to Use the Tools
 
 1. Open the relevant workbook page to review its scope, intended users, and usage guidance.

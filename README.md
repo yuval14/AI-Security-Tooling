@@ -66,7 +66,7 @@ The workbook incorporates practical mappings to major AI security and risk-manag
 ### AI Coding Agent Security Requirements
 
 - [Workbook page](./AI_Coding_Agent_Security_Requirements/)
-- [Download Excel workbook](./AI_Coding_Agent_Security_Requirements/AI%20Coding%20Agent%20Security%20Requirements%20Based%20on%20the%20Document%20The%20New%20SDLC%20With%20Vibe%20Coding_v1.0.xlsx)
+- [Download Excel workbook](./AI_Coding_Agent_Security_Requirements/AI_Coding_Agent_Security_Requirements%20Based%20on%20the%20Document%20The%20New%20SDLC%20With%20Vibe%20Coding_v1.0.xlsx)
 
 A security-requirements workbook for organizations using AI coding agents and agentic software-development workflows. It translates concepts from **The New SDLC With Vibe Coding** into practical requirements for governance, identity, permissions, repository access, execution isolation, secret protection, supply-chain security, testing, logging, traceability, human approval, incident response, and recovery.
 
